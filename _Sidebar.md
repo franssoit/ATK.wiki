@@ -1,2 +1,2 @@
-* [Home](../)
-* [ARO integration](../ARO-integration)
+* [Home](/)
+* [ARO integration](/ARO-integration)
