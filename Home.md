@@ -16,6 +16,8 @@ The ATK _Script Recorder_ tool enables you to record actions performed on the mo
 (touch screen, key press ...). These actions are then translated into a script, and saved in a file. Other script commands can be manually added to the script to perform special actions such as taking 
 screenshot, make a loop on a set of actions, including another script file etc...
 	
+![Script recorder](https://raw.githubusercontent.com/Orange-OpenSource/ATK/master/docs/help/images/tools_recorder_recording.png)
+
 ATK now integrates with [ARO](http://developer.att.com/application-resource-optimizer?sid=29147&utm_source=Orange&utm_medium=PartnerLink&utm_Campaign=AROPartnership ). This lets you gather ARO trace files while running automatic tests and then analyze them with ARO directly from ATK.
 
 As mentionned above, ATK is also able to take screenshots during a test. These screenshots are used to check the application behaviour or state during the test. To avoid fastidious manual check, the ATK _Screenshot comparator_ automatically compares the resulting set of screenshots with a set of reference screenshots, and points out the failing images.
