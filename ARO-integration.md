@@ -2,3 +2,4 @@ If you dont know yet what ARO is, I'd suggest you to read more about it [here](h
 
 When you are monitoring in phone or running a test suite, you can tell ATK to launch the _ARO Data Collector_.
 This can be done through the monitoring configuration by checking "enable ARO".
+When ATK opens a results directory, it also checks for an ARO subdirectory and launch ARO if it finds one (at the moment this feature requires some tweak in ARO source code in order to make it work, see [this fork](https://github.com/pcrepieux/ARO)). 
