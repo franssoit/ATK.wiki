@@ -10,7 +10,7 @@ There are 2 tabs in ATK Test Manager:
 * Script Test tab, that enables you to load different script tests and launch them sequentially on the device.
 * Random Test tab, that enables you to perform random test ("monkey" test) on the device.
 
-![https://github.com/Orange-OpenSource/ATK/raw/master/docs/help/images/ATK_main_ui.png](ATK main window)
+![https://raw.githubusercontent.com/Orange-OpenSource/ATK/master/docs/help/images/ATK_main_ui.png](ATK main window)
 The ATK _Script Recorder_ tool enables you to record actions performed on the mobile device 
 (touch screen, key press ...). These actions are then translated into a script, and saved in a file. Other script commands can be manually added to the script to perform special actions such as taking 
 screenshot, make a loop on a set of actions, including another script file etc...
