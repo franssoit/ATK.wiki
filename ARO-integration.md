@@ -4,4 +4,8 @@ When you are monitoring a phone or running a test suite, you can tell ATK to lau
 This can be done through the monitoring configuration by checking "enable ARO".
 ![Enabling ARO](https://raw.githubusercontent.com/Orange-OpenSource/ATK/master/docs/help/images/ARO_enabled.png)
 
-When ATK opens a results directory, it also checks for an ARO subdirectory and launch ARO if it finds one (at the moment this feature requires some tweak in ARO source code in order to make it work, see [this fork](https://github.com/pcrepieux/ARO)). 
+When your monitoring session or script has finised, ATK will pull the data collected by ARO from your phone and save them with its own measures (CPU,memory,...). 
+
+Then, if you open an ATK result directory that contains ARO collected data, it will also launch ARO to let you analyze the traffic (at the moment this feature requires some tweak in ARO source code in order to make it work, see [this fork](https://github.com/pcrepieux/ARO)).
+
+![ARO diagnostics](https://raw.githubusercontent.com/Orange-OpenSource/ATK/master/docs/help/images/ARO_diagnostics.png)
