@@ -1,5 +1,3 @@
-# ATK Presentation
-
 The **Accelerator Test Kit** is a software that emulates the user interaction
 with a phone, allowing automatic testing of embedded applications.  
   
