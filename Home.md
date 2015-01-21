@@ -12,19 +12,13 @@ Manager : select Start > Programs > ATK > ATK. You may have to click on the
 "**[Device detection](ATK_device_detection.html)**" button to select the
 correct device.  
   
-There are three tabs in ATK Test Manager :
+There are two tabs in ATK Test Manager :
 
-  * **[Script Test](ATK_script_tests.html)** tab
-, that enables you to load different script tests and launch them sequentially
-on the device.
+  * **[Script Test](https://raw.githubusercontent.com/Orange-OpenSource/ATK/master/docs/help/images/.html)** tab, that enables you to load different script tests and launch them sequentially on the device.
 
-  * **Random Test** tab
-, that enables you to perform random test ("monkey" test) on the device.
+  * **Random Test** tab, that enables you to perform random test ("monkey" test) on the device.
 
-  * **MixScript Test** tab
-, that enables you to load different script tests and launch them in a random
-order on the device.  
-![ATK main interface](images/ATK_main_ui.png)  
+![ATK main window](https://raw.githubusercontent.com/Orange-OpenSource/ATK/master/docs/help/images/ATK_main_ui.png)
   
 The ATK "**[Script Recorder](tool_script_recorder.html)**" tool enables you to
 record actions performed on the mobile device (touch screen, key press ...).
