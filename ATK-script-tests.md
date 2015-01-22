@@ -20,7 +20,7 @@ There are different ways to add scripts into the current check-list :
 
   * Drag and drop your test script files from your explorer to the ATK tab window. 
   * Click on the ![](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_add_button.png) button and indicate the path to the test script you want to add (the script file can be either on your computer or on a web server). 
-  * Open the File > Add directory... menu or click on the ![](images/ATK_add_dir_button.png) button. Indicate the path to a directory containing tests scripts files. All the tests files under this directory will be added to the current check-list.  
+  * Open the File > Add directory... menu or click on the ![](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_add_dir_button.png) button. Indicate the path to a directory containing tests scripts files. All the tests files under this directory will be added to the current check-list.  
   
 
   * Open the File > Add check-list... menu. Indicate the path to an already saved .mcl check-list file. All the files defined in the check-list will be added to the current check-list. 
@@ -28,8 +28,8 @@ There are different ways to add scripts into the current check-list :
 Saving and loading a check-list
 
 In order to **save** the current check-list open the File > Save (or Save
-as...) menu or click on the ![](images/ATK_save_button.png) (or
-![](images/ATK_saveas_button.png)) button. Indicate the path and name of the
+as...) menu or click on the ![](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_save_button.png) (or
+![](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_saveas_button.png)) button. Indicate the path and name of the
 .mcl file where will be saved the current check-list description.  
   
 In order to **load** a check-list, open the File > Open... menu or click on
