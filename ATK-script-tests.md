@@ -9,7 +9,7 @@ Manager : select Start > Programs > ATK > ATK. You may have to click on the
 correct device. Select the "Script Test" tab.  
   
   
-![ATK Script Test tab](https://raw.githubusercontent.com/Orange-OpenSource/ATK/master/docs/help/ATK_script_test_tab.png)  
+![ATK Script Test tab](https://raw.githubusercontent.comOrange-OpenSource/ATK/blob/master/docs/help/images/ATK_script_test_tab.png)  
   
 
 Adding scripts to the check-list
