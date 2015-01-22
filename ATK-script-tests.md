@@ -19,7 +19,7 @@ Test Manager. This list is displayed in the tab window.
 There are different ways to add scripts into the current check-list :
 
   * Drag and drop your test script files from your explorer to the ATK tab window. 
-  * Click on the ![](images/ATK_add_button.png) button and indicate the path to the test script you want to add (the script file can be either on your computer or on a web server). 
+  * Click on the ![](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_add_button.png) button and indicate the path to the test script you want to add (the script file can be either on your computer or on a web server). 
   * Open the File > Add directory... menu or click on the ![](images/ATK_add_dir_button.png) button. Indicate the path to a directory containing tests scripts files. All the tests files under this directory will be added to the current check-list.  
   
 
