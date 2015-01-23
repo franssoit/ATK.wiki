@@ -64,13 +64,13 @@ understand how to configure your tests with the wizard.
 Running tests
 
 In order to run the tests of the check-list, click on the
-![](images/ATK_play_button.png) button. All the tests of the check-list will
+![](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_play_button.png) button. All the tests of the check-list will
 be played on the connected phone, in the same order as they appear in the
 list.  
 If you want to run only a subset of the tests, select one ore more tests in
-the check-list and click on the ![](images/ATK_play_sel_button.png) button.  
+the check-list and click on the ![](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_play_sel_button.png) button.  
   
-While a test is running, you can click on the ![](images/ATK_stop_button.png)
+While a test is running, you can click on the ![](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_stop_button.png)
 button, to stop the current test session.  
   
 If you want to see the resulting resources measurement graphs appear in real-
