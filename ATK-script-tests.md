@@ -33,7 +33,7 @@ as...) menu or click on the ![](https://github.com/Orange-OpenSource/ATK/blob/ma
 .mcl file where will be saved the current check-list description.  
   
 In order to **load** a check-list, open the File > Open... menu or click on
-the ![](images/ATK_open_checklist_button.png) button. Indicate the path to an
+the ![](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_open_checklist_button.png) button. Indicate the path to an
 already saved .mcl check-list file. All the files defined in the check-list
 will replace the current check-list.
 
@@ -45,7 +45,7 @@ will be measured during the test, and what will be displayed in the resulting
 graphs.  
   
   
-![Monitoring configuration](images/ATK_checklist_config.png)  
+![Monitoring configuration](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_checklist_config.png)  
   
 In the "Monitoring Config" column, click on a case to make the selection list
 appear, and select the good configuration for your test. Some default
@@ -78,7 +78,7 @@ time during the tests, open the Edit > Configuration... menu and select the
 "Real Time Graph" radio button.  
   
   
-![ATK script test passed](images/ATK_script_test_passed.png)  
+![ATK script test passed](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_script_test_passed.png)  
   
 You can see in the "Verdict" column a label "Passed" appear once the test has
 been passed.
@@ -101,10 +101,10 @@ The resulting folder of a test contains :
   * The various resources measurement values in excel files (.csv), the actions logged (actions.xml) and the graph configuration file (confile.xml). All these files are used by the Graph Analyzer tool.
   * A "screenshots" folder containing all the screenshots taken during the test (if any). 
 In order to view the results of a test, double-click on its "Verdict" case, or
-select the test line and click on the ![](images/ATK_report_button.png)
+select the test line and click on the ![](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_report_button.png)
 button. This will open the summary report in a window :  
   
-![ATK summary report window](images/ATK_report.png)  
+![ATK summary report window](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_report.png)  
   
 You can launch the "Screenshot comparator" tool by double-click on the camera
 image of a test. This will enable you to automatically compare the screenshots
