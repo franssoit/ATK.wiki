@@ -4,7 +4,7 @@ with USB cable. A "device detection" button is displayed on ATK Test manager
 ![ATK device selection button](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_devdetect_button.png)  
   
 ![Script Recorder device selection
-button](images/https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_recorder_devdetect_button.png)  
+button](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_recorder_devdetect_button.png)  
   
 By default, this button displays the first device detected or "No phone" if no
 phone is connected. The phone displayed will be the one used to record or run
