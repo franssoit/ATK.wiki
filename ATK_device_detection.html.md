@@ -13,7 +13,7 @@ the tests.
 If more than one phone is connected, click on the button to make the
 "Connected devices" panel appear :  
   
-![ATK Connected devices Panel](images/ATK_devdetect_panel.png)  
+![ATK Connected devices Panel](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_devdetect_panel.png)  
   
 The list of the phones detected by ATK is displayed. Click on a phone line to
 select it (the "device detection" button will display the name of the new
@@ -39,6 +39,6 @@ selected device status is AVAILABLE, the phone icon screen displayed in the
 "Device detection" button is blue, otherwise it is red :  
   
   
-![ATK Device disconnected example](images/ATK_devdetect_disconnected2.png)
-![ATK Device disconnected example](images/ATK_devdetect_disconnected.png)  
+![ATK Device disconnected example](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_devdetect_disconnected2.png)
+![ATK Device disconnected example](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_devdetect_disconnected.png)  
  
