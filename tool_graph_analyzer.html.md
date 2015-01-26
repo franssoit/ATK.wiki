@@ -6,7 +6,7 @@ In order to open the ATK Graph Analyser tool, click on the graph icon in the
 "[ ATK Test Manager](ATK_presentation.html)" tests check-list, or select Start
 > Programs > ATK > Analyzer.  
   
-![Open the graph analyzer tool](images/tools_analyzer_open1.png)  
+![Open the graph analyzer tool](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/tools_analyzer_open1.png)  
   
 If you open the Graph Analyzer within the ATK Test Mananager, it will display
 the resulting graphs of the selected test.  
@@ -19,8 +19,8 @@ using "File > add a reference graph" menu, and indicating a specific result
   
 Here is the Graph Analyzer window :  
   
-![Graph analyzer](images/tools_analyzer_description1.png)  
+![Graph analyzer](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help//tools_analyzer_description1.png)  
   
 The Graph Analyzer has also zoom capabilities :  
   
-![Graph analyzer zoom feature](images/tools_analyzer_zoom1.png)  
+![Graph analyzer zoom feature](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help//tools_analyzer_zoom1.png)  
