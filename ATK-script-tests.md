@@ -110,7 +110,7 @@ You can launch the "Screenshot comparator" tool by double-click on the camera
 image of a test. This will enable you to automatically compare the screenshots
 taken during this test, with a set of reference screenshots.  
   
-You can launch the "[Graph Analyzer](tool_graph_analyzer.html)" tool by
+You can launch the "[Graph Analyzer](tool-graph-analyzer)" tool by
 double-clicking on the graph image of a test. This will enable you to compare
 and the various resources measurement graphs, together with the actions
 performed.  
