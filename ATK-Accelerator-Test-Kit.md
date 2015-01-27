@@ -14,7 +14,7 @@ correct device.
   
 There are two tabs in ATK Test Manager :
 
-  * **[Script Test](https://raw.githubusercontent.com/Orange-OpenSource/ATK/master/docs/help/images/ATK_script_tests.html)** tab, that enables you to load different script tests and launch them sequentially on the device.
+  * **[Script Test](ATK_script_tests.html)** tab, that enables you to load different script tests and launch them sequentially on the device.
 
   * **Random Test** tab, that enables you to perform random test ("monkey" test) on the device.
 
