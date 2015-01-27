@@ -19,8 +19,8 @@ using "File > add a reference graph" menu, and indicating a specific result
   
 Here is the Graph Analyzer window :  
   
-![Graph analyzer](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help//tools_analyzer_description1.png)  
+![Graph analyzer](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/tools_analyzer_description1.png)  
   
 The Graph Analyzer has also zoom capabilities :  
   
-![Graph analyzer zoom feature](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help//tools_analyzer_zoom1.png)  
+![Graph analyzer zoom feature](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/tools_analyzer_zoom1.png)  
