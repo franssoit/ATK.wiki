@@ -14,7 +14,7 @@ correct device.
   
 There are two tabs in ATK Test Manager :
 
-  * **[Script Test](ATK_script_tests)** tab, that enables you to load different script tests and launch them sequentially on the device.
+  * **[Script Test](ATK-script-tests)** tab, that enables you to load different script tests and launch them sequentially on the device.
 
   * **Random Test** tab, that enables you to perform random test ("monkey" test) on the device.
 
