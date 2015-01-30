@@ -1,6 +1,6 @@
 
 Before running a test or perfornming "[Free
-monitoring](ATK_free_monitoring.html)", you must specify its monitoring
+monitoring](ATK-free-monitoring)", you must specify its monitoring
 configuration file. This configuration file will indicate the list of
 resources to measure during the test (Storage, Cpu, Memory etc...). For each
 resource, it will specify its graph color, scale, x and y labels. This
@@ -9,7 +9,7 @@ log traces, etc ...) that will be logged during a test.
   
 The configuration file is used by "[ATK Test Manager](ATK-accelerator-test-kit)"
 to know which resources and actions events must be traced during a test, but
-also by the "[Graph Analyzer](tool_graph_analyzer.html)" tool, that enable you
+also by the "[Graph Analyzer](tool-graph-analyzer)" tool, that enable you
 to compare the various resulting graphs of a test.  
   
 The configurations are saved into XML files. The first time you will launch
