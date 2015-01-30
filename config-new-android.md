@@ -65,7 +65,7 @@ found the good channel. Here is the example of traces you get with previous
 keyboard channel :  
   
 ![adb shell getevent on a keyboard channel
-example](images/Config_adb_shell_keypad.png)  
+example](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/Config_adb_shell_keypad.png)  
 Now edit your config file, and indicate the corresponding channel names (not
 channel ids) in the <CanalPattern> section. For the same example :  
   
@@ -103,7 +103,7 @@ it should look like :
   
 For example :  
   
-![findind key codes](images/Config_adb_shell_keypad.png)  
+![findind key codes](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/Config_adb_shell_keypad.png)  
   
   
 Convert in decimal the hexa key code indicated. Then for each key code found,
@@ -164,7 +164,7 @@ will call a **sequence** the set of events between two flush events. Looking
 at the other configuration files might also help you a lot, because you'll
 find often the same touchscreen patterns from a device to another.  
   
-![An example of sequence](images/Config_adb_shell_sequence.png)  
+![An example of sequence](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/Config_adb_shell_sequence.png)  
 
 * If the **flush** event line is always preceded by the same event (for example "0000 0002 00000000"), add the following line in your config file :  
 
@@ -194,7 +194,7 @@ replace the ratio line by the following lines :
         <Pattern name="ratioY" value="<Y_ratio_value>" >  
   
 ![An example of min and max
-values](images/Config_adb_shell_min_max_values.png)  
+values](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/Config_adb_shell_min_max_values.png)  
 
 * In all the sequences of events, identify the the touch **down** and **up** event lines. Generally, the up event is only in the last sequence. And the down event is either present in all the other sequences, or only in the first sequence. They have the same hexa code, and can't be both in the same sequence of events. They often look like :  
 
@@ -230,6 +230,7 @@ Various configuration options
   
 
 * In a sequence, look at the order of the events. If the touch down event is sent before the X and Y events, then add the following line :  
+
         <Option name="sendMouseEventFirst" value="true" /\>  
   
 
