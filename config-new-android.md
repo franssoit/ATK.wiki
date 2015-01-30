@@ -78,6 +78,7 @@ channel ids) in the <CanalPattern> section. For the same example :
 Replace red values with your own channel names. If your phone has two keyboard
 channels, uncomment the second line and indicate the second keyboard channel
 name value. In that case, you will have two KeyMapping sections :  
+
       <KeyMapping canal="keyboard">  
         Keys handled by the first keyboard canal ...   
       </KeyMapping\>  
