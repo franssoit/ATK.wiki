@@ -10,7 +10,7 @@ Sony Ericsson and Samsung.
 
 B  D  I  K  L  R  S  T
 
-Beep
+__Beep__
 
 **Supported by platforms:** Sony Ericsson.  
 Ask phone to make "beep" sound.  
