@@ -110,12 +110,13 @@ Convert in decimal the hexa key code indicated. Then for each key code found,
 insert a line in the <KeyMapping> section of your config file. For the same
 example :  
   
-      \<KeyMapping\>  
-        &ltKey; name="MENU" code="139" /\>  
-        &ltKey; name="BACK" code="158" /\>  
-        &ltKey; name="HOME" code="102" /\>  
+      <KeyMapping>  
+        &ltKey; name="MENU" code="139" />  
+        &ltKey; name="BACK" code="158" />  
+        &ltKey; name="HOME" code="102" />  
         etc...  
-      \</KeyMapping\>  
+      </KeyMapping>  
+
 You are free to indicate the name that you want for a keycode, but for a
 better readability, try to use (as far as you can) the same names than the
 other devices. Look at the other configurations file to see the name already
@@ -125,16 +126,16 @@ used for other Android phone keys.
 Special case : touch soft keys
 
 It can happen that your device has touch soft keys on its screen. When you
-type adb shell getevent <touch_channel_id> and press these softkeys, you'll
+type adb shell getevent \<touch_channel_id\> and press these softkeys, you'll
 just get touch events traces (no hexa_key_code). In that special case, you'll
 need to define these keys by using their X Y position on the screen :  
   
-      \<SoftKeyMapping\>  
-        &ltKey; name="MENU" avgX="102" avgY="800" /\>  
-        &ltKey; name="BACK" avgX="240" avgY="800" /\>  
-        &ltKey; name="HOME" avgX="320" avgY="800" /\>  
+      <SoftKeyMapping>  
+        &ltKey; name="MENU" avgX="102" avgY="800" />  
+        &ltKey; name="BACK" avgX="240" avgY="800" />  
+        &ltKey; name="HOME" avgX="320" avgY="800" />  
         etc...  
-      \</SoftKeyMapping\>  
+      </SoftKeyMapping>  
 Any touch press which coordinates match (more or less 20 pixels) with one of
 the defined avgX and avgY values, will be considered as a key press.  
   
