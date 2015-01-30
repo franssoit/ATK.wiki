@@ -19,7 +19,7 @@ files manually.
   
   
   
-![Monitoring configuration](images/ATK_checklist_config.png)  
+![Monitoring configuration](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_checklist_config.png)  
   
 In the "Monitoring Config" column, click on a case to make the selection list
 appear, and select the good configuration for your test. Some default
