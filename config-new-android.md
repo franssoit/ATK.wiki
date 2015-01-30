@@ -27,7 +27,7 @@ Check the Android configuration file
 First of all, check if a configuration file is present for your phone model :
 
   * Connect your Android phone with USB cable. No other Android phone must be connected, and no Android emulator must be running. 
-  * Open a command window and type  > adb shell getprop
+  * Open a command window and type  **> adb shell getprop**
   * Note the values of the properties **ro.product.manufacturer** and **ro.build.product**. Let's call them respectively \<manufacturer\> and \<product\> values. 
   * Look in the \<ATK_install\>/AndroidTools/conf folder : if a file named \<manufacturer\>_\<product\>.xml exists, then your phone should be detected by ATK. If not, you will have to create it, as follow. 
 
@@ -48,7 +48,7 @@ Edit the new config file and insert the lines :
 
 Find the event channels
 
-In a command window, type  \> adb shell getevent (then CTRL+C to exit). This
+In a command window, type  **\> adb shell getevent** (then CTRL+C to exit). This
 will list the distinct event channels of your phone. You will have to find the
 **keyboard** and **touchscreen** event channels (be careful, for some devices
 there are two channels for keyboard events). ATK will use these channels to
@@ -57,7 +57,7 @@ help you to find the good channels :
   
 ![adb shell getevent example](images/Config_adb_shell_getevent.png)  
 Then check that you have really found the keyboard (resp. touchscreen)
-channel. Type  \> adb shell getevent \<channel_id\> (channel id begins with
+channel. Type  **\> adb shell getevent \<channel_id\>** (channel id begins with
 /dev/input/event...) in your command window, and perform keypress (resp.
 touch) events on your phone. If you see event traces appear in your window (in
 the same time that you perform actions on your phone), it means that you've
@@ -92,12 +92,14 @@ Find the key codes
 
 Now you'll have to find the codes corresponding to each key of your phone.  
   
-Type  \> adb shell getevent \<keyboard_channel_id\> (channel id begins with
+Type  **\> adb shell getevent \<keyboard_channel_id\>** (channel id begins with
 /dev/input/event...) in your command window.  
+
 Press a key on your phone and look at the event traces in your command window,
 it should look like :  
-0001 \<hexa_key_code\> 00000001  
-0001 \<hexa_key_code\> 00000000  
+
+    0001 \<hexa_key_code\> 00000001  
+    0001 \<hexa_key_code\> 00000000  
   
 For example :  
   
