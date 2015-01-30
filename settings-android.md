@@ -20,11 +20,11 @@ application named "ATK Monitor" is automatically installed and started by ATK
 on your device. When ATK Monitor is running, you can see a green square on the
 top left corner of your Android phone:  
   
-![ATK Monitor is running](images/settings_android_atk_monitor_running.png)  
+![ATK Monitor is running](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/settings_android_atk_monitor_running.png)  
 If ATK is not running, go to the "Applications" page on your phone and launch
 ATK Monitor:  
   
-![ATK Monitor is running](images/settings_android_atk_monitor.png)  
+![ATK Monitor is running](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/settings_android_atk_monitor.png)  
 If ATK Monitor is not installed, you can find its package under
 <ATK_install_path>/AndroidTools/ATKMonitor.apk and install it manually on your
 phone.  
