@@ -28,7 +28,7 @@ First of all, check if a configuration file is present for your phone model :
 
   * Connect your Android phone with USB cable. No other Android phone must be connected, and no Android emulator must be running. 
   * Open a command window and type  > adb shell getprop
-  * Note the values of the properties [ro.product.manufacturer] and [ro.build.product] (let's call them respectively <manufacturer> and <product> values) 
+  * Note the values of the properties **ro.product.manufacturer** and **ro.build.product** .Let's call them respectively <manufacturer> and <product> values. 
   * Look in the <ATK_install>/AndroidTools/conf folder : if a file named <manufacturer>_<product>.xml exists, then your phone should be detected by ATK. If not, you will have to create it, as follow. 
 
 Create the Android configuration file
