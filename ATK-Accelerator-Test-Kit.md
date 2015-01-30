@@ -12,7 +12,7 @@ Manager : select Start > Programs > ATK > ATK. You may have to click on the
 "**[Device detection](ATK-device-detection)**" button to select the
 correct device.  
 
-The device may not be recognize by ATK if it is a new device (new manufacturer or new model), in tha case you will have to perform the "**[New Android Device Configuration](ATK-config-new-android)**"
+The device may not be recognize by ATK if it is a new device (new manufacturer or new model), in tha case you will have to perform the "**[New Android Device Configuration](ATK-config-new-android)**".
   
 There are two tabs in ATK Test Manager :
 
