@@ -3,7 +3,7 @@ with a phone, allowing automatic testing of embedded applications.
   
 During a test, ATK measures device resources consumption (cpu, power, memory
 etc ...) in real-time, and then provides graph report (pdf and html format) as
-a result. The ATK "**[Graph Analyzer](tool_graph_analyzer.html)**" tool
+a result. The ATK "**[Graph Analyzer](ATK-graph-analyzer)**" tool
 enables you to map together different sources of data graph and events in
 order to perform correlation.  
   
