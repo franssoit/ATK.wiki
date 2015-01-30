@@ -4,7 +4,7 @@ These scenarii are displayed on the screen in a simple script format, and can
 be saved into .tst test script files.  
   
 In order to open the ATK Script Recorder tool, click on the red circle button
-of the "[ATK Test Manager](ATK-accelerator-tool-kit)", or select Start > Programs >
+of the "[ATK Test Manager](ATK-accelerator-test-kit)", or select Start > Programs >
 ATK > ScriptRecorder.  
 ![Open the script recorder tool](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/tools_recorder_open.png)  
 
@@ -74,4 +74,4 @@ This will enable you to check if the script is correctly played on the phone.
 At any time, you can click on the blue square button to stop script playing.  
   
 Note that script recorder does not log resources consumption when playing. To
-log resources you must use [ATK main tool](ATK-accelerator-tool-kit).  
+log resources you must use [ATK main tool](ATK-accelerator-test-kit).  
