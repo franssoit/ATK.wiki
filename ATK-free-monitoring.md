@@ -12,7 +12,7 @@ correct device.
   
 ![ATK main UI](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_free_monitor.png)  
   
-Click on the ![](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help//ATK_monitor_button.png) button. A new window will
+Click on the ![](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_monitor_button.png) button. A new window will
 appear :  
   
   
