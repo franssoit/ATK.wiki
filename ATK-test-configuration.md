@@ -9,7 +9,7 @@ log traces, etc ...) that will be logged during a test.
   
 The configuration file is used by "[ATK Test Manager](ATK-accelerator-test-kit)"
 to know which resources and actions events must be traced during a test, but
-also by the "[Graph Analyzer](tool-graph-analyzer)" tool, that enable you
+also by the "[Graph Analyzer](ATK-graph-analyzer)" tool, that enable you
 to compare the various resulting graphs of a test.  
   
 The configurations are saved into XML files. The first time you will launch
