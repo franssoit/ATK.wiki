@@ -33,7 +33,7 @@ configure your tests with the wizard.
 Url markers
 
 Url markers are available in real time graphics if you have activated
-"**[Network Monitor](settings_android.html#networkmonitor)**" in the settings
+"**[Network Monitor](settings-android#networkmonitor)**" in the settings
 (if your phone is rooted and has busybox installed). It will show you what web
 site has been requested and when. You can choose to show/hide the markers by
 clicking the "Display Url markers" checkbox.  
