@@ -20,7 +20,7 @@ There are two tabs in ATK Test Manager :
 
 ![ATK main window](https://raw.githubusercontent.com/Orange-OpenSource/ATK/master/docs/help/images/ATK_main_ui.png)
   
-The ATK "**[Script Recorder](tool_script_recorder.html)**" tool enables you to
+The ATK "**[Script Recorder](ATK-script-recorder)**" tool enables you to
 record actions performed on the mobile device (touch screen, key press ...).
 These actions are translated into script language commands, and saved into
 test script file. Other script commands can be manually added to the script to
