@@ -7,7 +7,7 @@ a result. The ATK "**[Graph Analyzer](ATK-graph-analyzer)**" tool
 enables you to map together different sources of data graph and events in
 order to perform correlation.  
   
-Connect the device you want to test with USB cable. Then launch ATK Test
+Connect the device you want to test with USB cable. See "**[Android Settings](ATK-android-settings)**". launch ATK Test
 Manager : select Start > Programs > ATK > ATK. You may have to click on the
 "**[Device detection](ATK-device-detection)**" button to select the
 correct device.  
