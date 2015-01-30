@@ -58,7 +58,7 @@ At any time, you can double-click on a .xml file name to make the
 configuration wizard appear. It will enable you to modify the selected
 configuration.  
   
-See **[Monitoring configuration](ATK_test_configuration.html)** section to
+See **[Monitoring configuration](ATK-test-configuration)** section to
 understand how to configure your tests with the wizard.  
 
 Running tests
