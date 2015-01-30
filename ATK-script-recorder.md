@@ -43,10 +43,10 @@ This submenu enables you to perform some actions on the selected lines :
 , to comment or uncomment the selected lines,
 
   * **Insert line Before**
-, to insert a new line just before the selected lines,
+, to insert a new line just before the selected lines, see "[Script Language](ATK-script-langage)",
 
   * **Insert line after**
-, to insert a new line just after the selected lines.  When you insert a new
+, to insert a new line just after the selected lines, see "[Script Language](ATK-script-langage)".  When you insert a new
 command line, the recorder perfoms auto-completion. It will automatically
 propose a list of commands that can complete the command your are typing :  
 ![Auto-completion](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/tools_recorder_autocompletion.png)  
