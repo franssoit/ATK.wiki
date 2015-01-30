@@ -41,7 +41,7 @@ In such a case, open the Edit > Configuration menu of ATK Test Manager, select
 the External tools tab. Then check the "Use specific ADB" checkbox and
 indicate the path to the specific adb.exe application :  
   
-![Configuring specific ADB](images/settings_adb_externaltools.png)  
+![Configuring specific ADB](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/settings_adb_externaltools.png)  
 
 Network Monitor
 
@@ -51,7 +51,7 @@ graph analyzer and on the real time graph.
   
 To enable it check "Use Network Monitor".  
   
-![Configuring specific ADB](images/settings_adb_externaltools1.png)  
+![Configuring specific ADB](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/settings_adb_externaltools1.png)  
 
 Android devices support
 
