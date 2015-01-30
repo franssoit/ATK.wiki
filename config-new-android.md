@@ -98,8 +98,8 @@ Type  **\> adb shell getevent \<keyboard_channel_id\>** (channel id begins with
 Press a key on your phone and look at the event traces in your command window,
 it should look like :  
 
-    0001 \<hexa_key_code\> 00000001  
-    0001 \<hexa_key_code\> 00000000  
+    0001 <hexa_key_code> 00000001  
+    0001 <hexa_key_code> 00000000  
   
 For example :  
   
@@ -111,9 +111,9 @@ insert a line in the <KeyMapping> section of your config file. For the same
 example :  
   
       <KeyMapping>  
-        &ltKey; name="MENU" code="139" />  
-        &ltKey; name="BACK" code="158" />  
-        &ltKey; name="HOME" code="102" />  
+        <name="MENU" code="139" />  
+        <name="BACK" code="158" />  
+        <name="HOME" code="102" />  
         etc...  
       </KeyMapping>  
 
@@ -131,9 +131,9 @@ just get touch events traces (no hexa_key_code). In that special case, you'll
 need to define these keys by using their X Y position on the screen :  
   
       <SoftKeyMapping>  
-        &ltKey; name="MENU" avgX="102" avgY="800" />  
-        &ltKey; name="BACK" avgX="240" avgY="800" />  
-        &ltKey; name="HOME" avgX="320" avgY="800" />  
+        <name="MENU" avgX="102" avgY="800" />  
+        <name="BACK" avgX="240" avgY="800" />  
+        <name="HOME" avgX="320" avgY="800" />  
         etc...  
       </SoftKeyMapping>  
 Any touch press which coordinates match (more or less 20 pixels) with one of
@@ -142,7 +142,7 @@ the defined avgX and avgY values, will be considered as a key press.
 
 Find the touchscreen patterns
 
-Type  \> adb shell getevent \<touchscreen_channel_id\> (channel id begins with
+Type  **\> adb shell getevent \<touchscreen_channel_id\>** (channel id begins with
 /dev/input/event... see Find event channels above) in your command window.
 Touch your phone screen quickly (for not getting too much traces) and take
 care to perform only one press on the screen. Then look **carefully** at the
@@ -154,7 +154,7 @@ Now edit your config file, and indicate the touchscreen event patterns in the
   
 
 * Identify the **flush** event, which is always "0000 0000 00000000". Insert the following line in your config file :  
-        \<Pattern name="flush" value="0 0 0" /\>  
+        <Pattern name="flush" value="0 0 0" />  
   
 For the next steps, it is important to notice that between two flush events,
 there is always the same sequence of events types. So in the following, we
@@ -165,46 +165,49 @@ find often the same touchscreen patterns from a device to another.
 ![An example of sequence](images/Config_adb_shell_sequence.png)  
 
 * If the **flush** event line is always preceded by the same event (for example "0000 0002 00000000"), add the following line in your config file :  
-        \<Pattern name="flush2" value="0 2 0" /\>  
+        <Pattern name="flush2" value="0 2 0" />  
   
 
 * In a sequence of events, identify the **X** and **Y** event lines. They often look like :  
-0003 <X_hexa_code> <X_position_code>  
-0003 <Y_hexa_code> <Y_position_code>  
+   0003 <X_hexa_code> <X_position_code>  
+   0003 <Y_hexa_code> <Y_position_code>  
 with Y_hexa_code = X_hexa_code + 1, and X_position_code & Y_position_code
 values varriing. Add the the following lines in your config file :  
-        \<Pattern name="X" value="3 \<X_hexa_code\>" /\>  
-        \<Pattern name="Y" value="3 <Y_hexa_code>" /\>  
+
+       <Pattern name="X" value="3 <X_hexa_code>" />  
+       <Pattern name="Y" value="3 <Y_hexa_code>" />  
   
 
-* Type  \> adb shell getevent -p in your command window, and look at the min and max values corresponding to the X_hexa_code. Look at the technical documentation of your phone, and find its X resolution value. Now calculate the ratio : **ratio_value = (X_max_value - X_min_value) / X_resolution_value** (ratio value is generally between 1 and 10).The ratio value can be a float value (for example 2.875). Add a line in your config file :  
-        \<Pattern name="ratio" value="\<ratio_value\>" /\>  
+* Type  **\> adb shell getevent -p** in your command window, and look at the min and max values corresponding to the X_hexa_code. Look at the technical documentation of your phone, and find its X resolution value. Now calculate the ratio : **ratio_value = (X_max_value - X_min_value) / X_resolution_value** (ratio value is generally between 1 and 10).The ratio value can be a float value (for example 2.875). Add a line in your config file :  
+
+        <Pattern name="ratio" value="\<ratio_value\>" />  
   
 Perform the analoguous calcul to find Y ratio. If X and Y ratio are different,
-replace the ratio line by the following lines :  
-        <Pattern name="ratioX" value="<X_ratio_value>" />  
-        <Pattern name="ratioY" value="<Y_ratio_value>" />  
+replace the ratio line by the following lines : 
+
+        <Pattern name="ratioX" value="<X_ratio_value>" >  
+        <Pattern name="ratioY" value="<Y_ratio_value>" >  
   
 ![An example of min and max
 values](images/Config_adb_shell_min_max_values.png)  
 
 * In all the sequences of events, identify the the touch **down** and **up** event lines. Generally, the up event is only in the last sequence. And the down event is either present in all the other sequences, or only in the first sequence. They have the same hexa code, and can't be both in the same sequence of events. They often look like :  
-\<0003_or_0001\> \<hexa_code\> \<greater_than_zero_code\> (down event)  
-\<0003_or_0001\> \<hexa_code\> 00000000 (up event)  
+    <0003_or_0001> <hexa_code> <greater_than_zero_code> (down event)  
+    <0003_or_0001> <hexa_code> 00000000 (up event)  
   
 Once you've found the down and up hexa code, add the the following lines in
 your config file :  
-        \<Pattern name="down" value="\<1_or_3\> \<hexa_code\> 1" /\>  
-        \<Pattern name="up" value="\<1_or_3\> \<hexa_code\> 0" /\>  
+        <Pattern name="down" value="<1_or_3> <hexa_code> 1" />  
+        <Pattern name="up" value="<1_or_3> <hexa_code> 0" />  
   
 Now type  > adb shell getevent -p in your command window, and look at the min
 and max values corresponding to the down event hexa code. If the max value is
 greater than 1, then add the following line :  
-        \<Pattern name="downmax" value="\<1_or_3\> \<hexa_code\> \<max_value\>" />  
+        <Pattern name="downmax" value="<1_or_3> <hexa_code> <max_value>" >  
   
 
 * Finally add the following line :  
-        \<Threshold name="move" value="15" /\>  
+        <Threshold name="move" value="15" />  
   
 this value indicate the X or Y minimum variation to consider that the user
 touch action has moved. Try with the proposed value and change it if the
@@ -221,19 +224,19 @@ Various configuration options
   
 
 * If you can't find any relevant mouse up code, and that a sequence always ends with two sequential flush events, try adding the following option:  
-        \<Option name="sendFlushTwiceForMouseUp" value="true" /\>  
+        <Option name="sendFlushTwiceForMouseUp" value="true" />  
   
 
 * If you can't find any relevant mouse up or mouse down event code in the sequences, try adding the following option:  
-        \<Option name="useSmartTouchDetection" value="true" /\>  
+        <Option name="useSmartTouchDetection" value="true" />  
   
 
 * If touch Press events are correctly recorded, but not well replayed, try adding the following option:  
-        \<Option name="useMonkeyForPress" value="true" /\>  
+        <Option name="useMonkeyForPress" value="true" />  
   
 
 * If touch events are correctly recorded, but not well replayed, try adding the following option:  
-        \<Option name="dontUseMonkey" value="true" /\>  
+        <Option name="dontUseMonkey" value="true" />  
   
 
 Congratulations, you've finished to configure your new Android phone !
