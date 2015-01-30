@@ -1,5 +1,6 @@
 
-If your [Android settings](settings_android.html) are correct, but your phone
+If your [Android settings](settings-android
+) are correct, but your phone
 is still not detected by ATK, it may be because your phone model has not been
 configured yet. In that case the Android wizard should appear and help you to
 generate a template configuration file or your phone (see Android wizard
