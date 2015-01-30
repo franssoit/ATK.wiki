@@ -69,11 +69,11 @@ example](images/Config_adb_shell_keypad.png)
 Now edit your config file, and indicate the corresponding channel names (not
 channel ids) in the <CanalPattern> section. For the same example :  
   
-      \<CanalPattern\>  
-        \<Pattern canal="keyboard" value="bravo-keypad" /\>  
-        \<!-- <Pattern canal="keyboard2" value="" /\> \\-->  
-        \<Pattern canal="touchscreen" value="synaptic-rmi-touchscreen" /\>  
-      \</CanalPattern\>  
+      <CanalPattern>  
+        <Pattern canal="keyboard" value="bravo-keypad" /\>  
+        <!-- <Pattern canal="keyboard2" value="" /\> \\-->  
+        <Pattern canal="touchscreen" value="synaptic-rmi-touchscreen" /\>  
+      </CanalPattern\>  
   
 Replace red values with your own channel names. If your phone has two keyboard
 channels, uncomment the second line and indicate the second keyboard channel
