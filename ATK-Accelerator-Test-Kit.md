@@ -16,7 +16,7 @@ There are two tabs in ATK Test Manager :
 
   * **[Script Test](ATK-script-tests)** tab, that enables you to load different script tests and launch them sequentially on the device.
 
-  * **Random Test** tab, that enables you to perform random test ("monkey" test) on the device.
+  * **[Random Test](ATK-random-tests)** tab, that enables you to perform random test ("monkey" test) on the device.
 
 ![ATK main window](https://raw.githubusercontent.com/Orange-OpenSource/ATK/master/docs/help/images/ATK_main_ui.png)
   
