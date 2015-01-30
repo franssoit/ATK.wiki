@@ -11,7 +11,7 @@ ATK > ScriptRecorder.
 Recording a script
 
 Plug your phone with a USB cable. You may have to click on the "**[Device
-detection](ATK_device_detection.html)**" to choose the phone on which you want
+detection](ATK-device-detection)**" to choose the phone on which you want
 to record actions. In order to record a new script, click on the red circle
 button :  
 ![Start recording a script](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/tools_recorder_start_record.png)  
