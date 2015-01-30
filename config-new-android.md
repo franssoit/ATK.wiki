@@ -88,7 +88,7 @@ name value. In that case, you will have two KeyMapping sections :
   
 If your phone has three keyboard channels, you can specify a keyboard3 canal.
 
-Find the key codes
+**Find the key codes**
 
 Now you'll have to find the codes corresponding to each key of your phone.  
   
@@ -123,7 +123,7 @@ other devices. Look at the other configurations file to see the name already
 used for other Android phone keys.  
   
 
-Special case : touch soft keys
+**Special case : touch soft keys**
 
 It can happen that your device has touch soft keys on its screen. When you
 type adb shell getevent \<touch_channel_id\> and press these softkeys, you'll
