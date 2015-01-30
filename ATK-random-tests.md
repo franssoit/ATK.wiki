@@ -6,7 +6,7 @@ Launch ATK Test Manager
 
 Connect the device you want to test with USB cable. Then launch ATK Test
 Manager : select Start > Programs > ATK > ATK. You may have to click on the
-"**[Device detection](ATK_device_detection.html)**" button to select the
+"**[Device detection](ATK-device-detection)**" button to select the
 correct device. Select the "Random Test" tab.  
   
   
