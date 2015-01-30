@@ -3,7 +3,7 @@ The aim of the Graph Analyser tool is to map together different sources of
 data graph and events in order to perform correlation.  
   
 In order to open the ATK Graph Analyser tool, click on the graph icon in the
-"[ ATK Test Manager](ATK-presentation)" tests check-list, or select Start
+"[ATK Test Manager](ATK-accelerator-test-kit)" tests check-list, or select Start
 > Programs > ATK > Analyzer.  
   
 ![Open the graph analyzer tool](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/tools_analyzer_open1.png)  
