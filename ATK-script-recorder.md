@@ -74,4 +74,4 @@ This will enable you to check if the script is correctly played on the phone.
 At any time, you can click on the blue square button to stop script playing.  
   
 Note that script recorder does not log resources consumption when playing. To
-log resources you must use [ATK main tool](-accelerator-tool-kit).  
+log resources you must use [ATK main tool](ATK-accelerator-tool-kit).  
