@@ -38,12 +38,12 @@ You can create your own configuration by selecting "Create a new config file
 ..." in the list. Indicate the name of the new configuration file and click
 "Ok" :  
   
-![Monitoring configuration](images/ATK_testconfig_new_name.png)  
+![Monitoring configuration](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_testconfig_new_name.png)  
   
 The phone monitoring configuration wizard window appears :  
   
 ![ATK Android Phone monitoring configuration Wizard
-example](images/ATK_testconfig_wizard.png)  
+example](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_testconfig_wizard.png)  
   
 The wizard window is divided into two or three panels :
 
