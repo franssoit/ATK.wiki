@@ -70,20 +70,20 @@ Now edit your config file, and indicate the corresponding channel names (not
 channel ids) in the <CanalPattern> section. For the same example :  
   
       <CanalPattern>  
-        <Pattern canal="keyboard" value="bravo-keypad" /\>  
-        <!-- <Pattern canal="keyboard2" value="" /\> \\-->  
-        <Pattern canal="touchscreen" value="synaptic-rmi-touchscreen" /\>  
-      </CanalPattern\>  
+        <Pattern canal="keyboard" value="bravo-keypad" />  
+        <!-- <Pattern canal="keyboard2" value="" /> \-->  
+        <Pattern canal="touchscreen" value="synaptic-rmi-touchscreen" />  
+      </CanalPattern>  
   
 Replace red values with your own channel names. If your phone has two keyboard
 channels, uncomment the second line and indicate the second keyboard channel
 name value. In that case, you will have two KeyMapping sections :  
-      \<KeyMapping canal="keyboard"\>  
+      <KeyMapping canal="keyboard">  
         Keys handled by the first keyboard canal ...   
-      \</KeyMapping\>  
-      \<KeyMapping canal="keyboard2"\>  
+      </KeyMapping\>  
+      <KeyMapping canal="keyboard2">  
         Keys handled by the second keyboard canal ...   
-      \</KeyMapping\>  
+      </KeyMapping>  
   
 If your phone has three keyboard channels, you can specify a keyboard3 canal.
 
