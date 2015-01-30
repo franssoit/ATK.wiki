@@ -57,4 +57,4 @@ Android devices support
 
 If your Android device is still not detected by ATK when plugged, check that
 it is currently supported. Please see the section "[Configuring a new Android
-device](config_new_android.html)".  
+device](ATK-config-new-android)".  
