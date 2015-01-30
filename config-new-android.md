@@ -136,6 +136,7 @@ need to define these keys by using their X Y position on the screen :
         <name="HOME" avgX="320" avgY="800" />  
         etc...  
       </SoftKeyMapping>  
+
 Any touch press which coordinates match (more or less 20 pixels) with one of
 the defined avgX and avgY values, will be considered as a key press.  
   
@@ -154,6 +155,7 @@ Now edit your config file, and indicate the touchscreen event patterns in the
   
 
 * Identify the **flush** event, which is always "0000 0000 00000000". Insert the following line in your config file :  
+
         <Pattern name="flush" value="0 0 0" />  
   
 For the next steps, it is important to notice that between two flush events,
@@ -165,12 +167,15 @@ find often the same touchscreen patterns from a device to another.
 ![An example of sequence](images/Config_adb_shell_sequence.png)  
 
 * If the **flush** event line is always preceded by the same event (for example "0000 0002 00000000"), add the following line in your config file :  
+
         <Pattern name="flush2" value="0 2 0" />  
   
 
 * In a sequence of events, identify the **X** and **Y** event lines. They often look like :  
+
       0003 <X_hexa_code> <X_position_code>  
       0003 <Y_hexa_code> <Y_position_code>  
+
 with Y_hexa_code = X_hexa_code + 1, and X_position_code & Y_position_code
 values varriing. Add the the following lines in your config file :  
 
@@ -198,6 +203,7 @@ values](images/Config_adb_shell_min_max_values.png)
   
 Once you've found the down and up hexa code, add the the following lines in
 your config file :  
+
         <Pattern name="down" value="<1_or_3> <hexa_code> 1" />  
         <Pattern name="up" value="<1_or_3> <hexa_code> 0" />  
   
