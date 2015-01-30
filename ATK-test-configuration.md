@@ -7,7 +7,7 @@ resource, it will specify its graph color, scale, x and y labels. This
 configuration file will also indicate the list of action markers (key presses,
 log traces, etc ...) that will be logged during a test.  
   
-The configuration file is used by "[ATK Test Manager](ATK-presentation.html)"
+The configuration file is used by "[ATK Test Manager](ATK-accelerator-test-kit)"
 to know which resources and actions events must be traced during a test, but
 also by the "[Graph Analyzer](tool_graph_analyzer.html)" tool, that enable you
 to compare the various resulting graphs of a test.  
