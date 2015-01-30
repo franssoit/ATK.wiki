@@ -6,22 +6,22 @@ Launch ATK Free monitoring
 
 Connect the device you want to monitor with USB cable. Then launch ATK Test
 Manager : select Start > Programs > ATK > ATK. You may have to click on the
-"**[Device detection](ATK_device_detection.html)**" button to select the
+"**[Device detection](ATK-device-detection)**" button to select the
 correct device.  
   
   
-![ATK main UI](images/ATK_free_monitor.png)  
+![ATK main UI](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_free_monitor.png)  
   
-Click on the ![](images/ATK_monitor_button.png) button. A new window will
+Click on the ![](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help//ATK_monitor_button.png) button. A new window will
 appear :  
   
   
-![ATK free monitoring launch window](images/ATK_free_monitor_start.png)  
+![ATK free monitoring launch window](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_free_monitor_start.png)  
   
 Select a configuration file. This will define which resources (cpu, memory,
 storage ...) or process will be measured, and what will be displayed in the
 resulting graphs report. See **[Monitoring
-configuration](ATK_test_configuration.html)** section to understand how to
+configuration](ATK-test-configuration)** section to understand how to
 configure your tests with the wizard.  
 
   * Press "Start" button to start monitoring the resources of your phone. You may have to specify the target directory for the results of the monitoring. 
@@ -38,4 +38,4 @@ Url markers are available in real time graphics if you have activated
 site has been requested and when. You can choose to show/hide the markers by
 clicking the "Display Url markers" checkbox.  
   
-![ATK free monitoring launch window](images/ATK_real_time_graph.png)  
+![ATK free monitoring launch window](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_real_time_graph.png)  
