@@ -33,7 +33,7 @@ Running random tests
 ![ATK Random Test running](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_random_test_checklist.png)  
   
 The name of the tested applications is used as Random Test name. Select your
-[Monitoring configuration](ATK-test-configuration) and indicate the
+**[Monitoring configuration](ATK-test-configuration)** and indicate the
 number of events to perform during the test (or time in sec for Nokia phones).
 Click on ![](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_play_button.png) button to launch the random tests.
 
@@ -43,6 +43,6 @@ In order to view the results of a test, double-click on its "Verdict" case, or
 select the test line and click on the ![](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_report_button.png)
 button.  
   
-You can launch the [Graph analyzer](tool-graph-analyzer) tool, to view
+You can launch the **[Graph analyzer](tool-graph-analyzer)** tool, to view
 the resource consumption graphs (the resulting graph datas are stored under
 <result_folder>/<your_random_test_name_folder>).  
