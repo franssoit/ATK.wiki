@@ -169,8 +169,8 @@ find often the same touchscreen patterns from a device to another.
   
 
 * In a sequence of events, identify the **X** and **Y** event lines. They often look like :  
-   0003 <X_hexa_code> <X_position_code>  
-   0003 <Y_hexa_code> <Y_position_code>  
+      0003 <X_hexa_code> <X_position_code>  
+      0003 <Y_hexa_code> <Y_position_code>  
 with Y_hexa_code = X_hexa_code + 1, and X_position_code & Y_position_code
 values varriing. Add the the following lines in your config file :  
 
@@ -192,8 +192,9 @@ replace the ratio line by the following lines :
 values](images/Config_adb_shell_min_max_values.png)  
 
 * In all the sequences of events, identify the the touch **down** and **up** event lines. Generally, the up event is only in the last sequence. And the down event is either present in all the other sequences, or only in the first sequence. They have the same hexa code, and can't be both in the same sequence of events. They often look like :  
-    <0003_or_0001> <hexa_code> <greater_than_zero_code> (down event)  
-    <0003_or_0001> <hexa_code> 00000000 (up event)  
+
+       <0003_or_0001> <hexa_code> <greater_than_zero_code> (down event)  
+       <0003_or_0001> <hexa_code> 00000000 (up event)  
   
 Once you've found the down and up hexa code, add the the following lines in
 your config file :  
@@ -203,10 +204,12 @@ your config file :
 Now type  > adb shell getevent -p in your command window, and look at the min
 and max values corresponding to the down event hexa code. If the max value is
 greater than 1, then add the following line :  
+
         <Pattern name="downmax" value="<1_or_3> <hexa_code> <max_value>" >  
   
 
 * Finally add the following line :  
+
         <Threshold name="move" value="15" />  
   
 this value indicate the X or Y minimum variation to consider that the user
