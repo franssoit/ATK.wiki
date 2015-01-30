@@ -218,27 +218,32 @@ script recorder tool does not detect correctly touch actions.
 
 Various configuration options
 
-* If the down event was present in all the sequences (except the last), add this line :  
-        \<Option name="sendMouseDownForMove" value="true" /\>  
+* If the down event was present in all the sequences (except the last), add this line : 
+ 
+        <Option name="sendMouseDownForMove" value="true" /\>  
   
 
 * In a sequence, look at the order of the events. If the touch down event is sent before the X and Y events, then add the following line :  
-        \<Option name="sendMouseEventFirst" value="true" /\>  
+        <Option name="sendMouseEventFirst" value="true" /\>  
   
 
 * If you can't find any relevant mouse up code, and that a sequence always ends with two sequential flush events, try adding the following option:  
+
         <Option name="sendFlushTwiceForMouseUp" value="true" />  
   
 
 * If you can't find any relevant mouse up or mouse down event code in the sequences, try adding the following option:  
+
         <Option name="useSmartTouchDetection" value="true" />  
   
 
 * If touch Press events are correctly recorded, but not well replayed, try adding the following option:  
+
         <Option name="useMonkeyForPress" value="true" />  
   
 
 * If touch events are correctly recorded, but not well replayed, try adding the following option:  
+
         <Option name="dontUseMonkey" value="true" />  
   
 
