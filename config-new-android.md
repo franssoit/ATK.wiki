@@ -55,7 +55,7 @@ there are two channels for keyboard events). ATK will use these channels to
 send/receive keypress and touch events. The names indicated in the list may
 help you to find the good channels :  
   
-![adb shell getevent example](images/Config_adb_shell_getevent.png)  
+![adb shell getevent example](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/Config_adb_shell_getevent.png)  
 Then check that you have really found the keyboard (resp. touchscreen)
 channel. Type  **\> adb shell getevent \<channel_id\>** (channel id begins with
 /dev/input/event...) in your command window, and perform keypress (resp.
