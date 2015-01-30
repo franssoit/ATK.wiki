@@ -20,7 +20,7 @@ avaible applications on your device. If ATK can't find any application
 automatically, it will let user enter manually the application name. Select
 one or multiple applications that you want to test :  
   
-![ATK Random Test applications selection](images/ATK_random_test_apps.png)  
+![ATK Random Test applications selection](https://github.com/Orange-OpenSource/ATK/blob/master/docs/help/images/ATK_random_test_apps.png)  
   
 For more details on how to manage test check-lists and configurations see
 **[ATK script tests](ATK_script_tests.html)** section, which is quite
